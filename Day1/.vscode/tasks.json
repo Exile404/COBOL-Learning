@@ -1,0 +1,19 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build COBOL",
+      "type": "shell",
+      "command": "cobc",
+      "args": ["-x", "-free", "${file}", "-o", "${fileDirname}/${fileBasenameNoExtension}"],
+      "group": { "kind": "build", "isDefault": true },
+      "presentation": { "reveal": "always", "panel": "shared" }
+    },
+    {
+      "label": "run COBOL",
+      "type": "shell",
+      "command": "${fileDirname}/${fileBasenameNoExtension}",
+      "presentation": { "reveal": "always", "panel": "shared" }
+    }
+  ]
+}
